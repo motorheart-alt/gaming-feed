@@ -14,6 +14,13 @@ FEEDS = [
     ("PlayGround", "https://www.playground.ru/rss/news"),
     ("Игромания",  "https://www.igromania.ru/rss/news.xml"),
     ("Канобу",     "https://kanobu.ru/rss"),
+    ("GameMag",    "https://gamemag.ru/rss/feed"),
+    ("Sports Кибер", "https://cyber.sports.ru/rss/topnews.xml"),
+    ("Noob Club",  "https://www.noob-club.ru/rss2.xml"),
+    ("Coop-Land",  "https://coop-land.ru/rss.xml"),
+    ("Glass Cannon", "https://glasscannon.ru/feed"),
+    ("Shazoo",     "https://shazoo.ru/feed/rss"),
+    ("VGTimes",    "https://vgtimes.ru/rss.xml"),
 ]
 
 def find_image(entry):
