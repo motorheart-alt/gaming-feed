@@ -14,6 +14,7 @@ FEEDS = [
     ("PlayGround", "https://www.playground.ru/rss/news"),
     ("Игромания",  "https://www.igromania.ru/rss/news.xml"),
     ("Канобу",     "https://kanobu.ru/rss"),
+    ("ГеймХаб",     "http://gamerrjournal.blogspot.com/feeds/posts/default?alt=rss"),
     ("GameMag",    "https://gamemag.ru/rss/feed"),
     ("Sports Кибер", "https://cyber.sports.ru/rss/topnews.xml"),
     ("Noob Club",  "https://www.noob-club.ru/rss2.xml"),
